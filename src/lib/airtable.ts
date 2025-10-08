@@ -141,7 +141,7 @@ export const fetchNumbersFromAirtable = async (
       {
         method: "GET",
         headers: {
-          Authorization: `Bearer patzFG0pvgLWYYzhr.08675b1674c96612fce2d011ca23e48476afe03a6c56360850db7c0815214759`,
+          Authorization: `Bearer  orig`,
           "Content-Type": "application/json",
         },
       }
